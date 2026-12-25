@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kebijakan privasi Saku</title>
+    <meta name="description" content="Data apa yang dipakai Saku, ke mana data itu pergi, dan cara menghapusnya." />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141715" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://adittanu.github.io/saku/privasi.html" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <!-- Halaman ini tidak memakai JavaScript aplikasi, jadi tetap terbaca di mana pun. -->
+    <link rel="stylesheet" crossorigin href="./assets/privasi-BCNAOKJo.css">
+    <script>(function(){var t=['air','auto'];try{t=JSON.parse(localStorage.getItem('saku-tema'))||t}catch(e){}var d=document.documentElement.dataset;d.skin=t[0];d.mode=t[1]=='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t[1]})()</script>
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <header>
+      <a class="home" href="./"><img src="./icon-192.png" alt="" width="44" height="44" /><span>Kembali ke Saku</span></a>
+    </header>
+    <main>
+      <h1>Kebijakan privasi Saku</h1>
+      <p class="date">Berlaku sejak 26 Desember 2026</p>
+      <p>Saku adalah aplikasi web untuk mencatat uang masuk dan uang keluar. Halaman ini menjelaskan data apa yang dipakai Saku, ke mana data itu pergi, dan cara menghapusnya.</p>
+
+      <section class="short" aria-labelledby="ringkas">
+        <h2 id="ringkas">Ringkasnya</h2>
+        <ul>
+          <li>Tanpa masuk akun, catatan Anda hanya tersimpan di HP Anda.</li>
+          <li>Kalau Anda masuk dengan Google, catatan uang ikut disimpan di server Saku supaya sama di semua HP.</li>
+          <li>Kalau Anda memotret struk, fotonya dikirim ke layanan AI untuk dibaca.</li>
+          <li>Saku tidak memasang iklan atau pelacak, dan tidak menjual data Anda.</li>
+          <li>Anda bisa menghapus catatan sendiri, kapan saja.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Yang tersimpan di HP Anda</h2>
+        <p>Semua yang Anda isi disimpan oleh browser di HP Anda: catatan uang, kantong, tabungan, jatah belanja, tagihan, utang, foto struk, nama panggilan, dan pengaturan.</p>
+        <p>Di aplikasi Android, isi uang, kalimat perkiraan, dan satu tagihan terdekat ikut disimpan di HP untuk widget di layar HP. Isinya tidak dikirim ke mana pun. Siapa pun yang melihat layar HP bisa membacanya, kecuali kalau Anda memakai PIN atau menyembunyikan uang.</p>
+        <p>PIN disimpan sebagai kode acak, bukan angkanya. PIN hanya menutup layar. Catatannya sendiri tidak dienkripsi, dan begitu juga berkas cadangan yang Anda simpan.</p>
+      </section>
+
+      <section id="google">
+        <h2>Kalau Anda masuk dengan Google</h2>
+        <p>Masuk dengan Google tidak wajib. Saku hanya meminta tanda pengenal akun dan alamat email Anda. Saku tidak bisa membuka Gmail, kontak, atau berkas Google Anda.</p>
+        <ul>
+          <li><b>Tanda masuk dari Google</b> berisi nomor akun dan alamat email. Server Saku memeriksanya sekali, lalu tidak menyimpannya.</li>
+          <li><b>Alamat email</b> disimpan di HP Anda saja, supaya terlihat akun mana yang sedang dipakai.</li>
+          <li><b>Nomor akun Google</b> disimpan di server sebagai kode satu arah, bersama waktu terakhir dipakai. Gunanya untuk menemukan catatan Anda saat masuk lagi.</li>
+        </ul>
+        <p>Data dari Google hanya dipakai untuk mengenali akun Anda. Data itu tidak dipakai untuk iklan, tidak dijual, dan tidak dikirim ke layanan AI. Pemakaiannya mengikuti <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk ketentuan Limited Use.</p>
+        <h3>Catatan yang ikut disimpan di server</h3>
+        <p>Setelah masuk, server menyimpan catatan uang dan keterangannya, kantong, kategori, tabungan, jatah belanja, tagihan, dan utang. Nama orang yang Anda tulis di catatan utang ikut tersimpan.</p>
+        <p>Foto struk, nama panggilan, PIN, dan pengaturan tidak ikut disimpan di server.</p>
+        <p>Pengelola Saku secara teknis bisa membuka isi catatan di server. Jangan menulis kata sandi, PIN bank, atau nomor kartu di catatan.</p>
+      </section>
+
+      <section>
+        <h2>Kode pembuka</h2>
+        <p>Saku dibuka dengan kode. Server menyimpan kode yang dipakai, kapan pertama dan terakhir dipakai, dan tanda acak untuk setiap HP yang membukanya. Kalau Anda masuk dengan Google, kodenya dihubungkan ke akun itu.</p>
+        <p>Nama dan nomor telepon Anda tidak disimpan di server Saku. Kalau Anda membeli kode lewat obrolan, pengelola Saku mencatat nama, kontak, dan pembayaran Anda secara terpisah, untuk melayani pembelian itu.</p>
+      </section>
+
+      <section>
+        <h2>Kalau Anda memotret struk</h2>
+        <p>Foto dikirim ke server Saku bersama daftar kategori Anda, misalnya Makan dan Gaji, dan tanggal hari itu. Server meneruskannya ke layanan AI pihak ketiga untuk dibaca. Server Saku tidak menyimpan fotonya.</p>
+        <p>Layanan AI itu punya aturan penyimpanan sendiri. Jangan memotret KTP, kartu bank, atau dokumen pribadi lain.</p>
+        <p>Jumlah foto per hari dibatasi. Untuk menghitungnya, server mengubah alamat internet Anda menjadi kode satu arah. Kode itu dihapus setelah lebih dari seminggu.</p>
+        <p>Kalau Anda memakai layanan AI sendiri, foto dikirim langsung ke layanan itu. Kuncinya hanya disimpan di HP Anda.</p>
+      </section>
+
+      <section>
+        <h2>Izin yang diminta di HP</h2>
+        <ul>
+          <li><b>Kamera dan foto</b> dipakai hanya saat layar “Foto struk” terbuka. Kamera mati begitu layar itu ditutup. Hanya foto yang Anda potret atau pilih yang dikirim untuk dibaca.</li>
+          <li><b>Mikrofon</b> dipakai hanya saat Anda mengetuk gambar mikrofon atau menahan tombol “Foto struk”. Suara diubah menjadi tulisan oleh layanan bawaan browser, misalnya milik Google atau Apple. Saku hanya menerima tulisannya.</li>
+          <li><b>Sensor gerak</b> dipakai untuk menggerakkan gambar di beranda. Datanya tidak disimpan dan tidak dikirim.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pihak lain yang ikut memproses data</h2>
+        <ul>
+          <li><b>GitHub Pages</b> menampilkan situs Saku. Baca <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">kebijakan privasi GitHub</a>.</li>
+          <li><b>Penyedia server sewaan</b> menyediakan komputer tempat server Saku berjalan. Servernya diurus sendiri oleh pengelola Saku.</li>
+          <li><b>Google Drive</b> menyimpan salinan cadangan server, di akun milik pengelola Saku.</li>
+          <li><b>Google</b> memproses masuk akun. Baca <a href="https://policies.google.com/privacy">kebijakan privasi Google</a>.</li>
+          <li><b>Layanan AI pihak ketiga</b> membaca foto struk.</li>
+        </ul>
+        <p>Seperti situs pada umumnya, server Saku bisa mencatat alamat internet dan waktu kunjungan. Servernya bisa berada di luar Indonesia.</p>
+        <p>Kalau Anda membagikan cadangan, tabel, atau pesan tagihan utang, isinya dikirim ke aplikasi yang Anda pilih, misalnya WhatsApp.</p>
+      </section>
+
+      <section>
+        <h2>Berapa lama data disimpan</h2>
+        <ul>
+          <li><b>Di HP:</b> sampai Anda menghapusnya.</li>
+          <li><b>Di server:</b> sampai Anda menghapusnya. Keluar dari akun tidak menghapus catatan di server.</li>
+          <li><b>Catatan yang Anda hapus satu per satu:</b> isinya ikut dihapus di server saat HP tersambung internet. Yang tersisa hanya nomor catatannya, supaya HP lain ikut menghapus.</li>
+          <li><b>Cadangan server:</b> server membuat salinan catatan setiap hari. Salinan itu disimpan di server dan di Google Drive milik pengelola Saku, paling lama 14 hari. Catatan yang sudah Anda hapus bisa masih ada di sana selama 14 hari.</li>
+          <li><b>Status masuk:</b> berakhir kalau tidak dipakai selama 180 hari.</li>
+        </ul>
+      </section>
+
+      <section id="hapus">
+        <h2>Cara menghapus data Anda</h2>
+        <ul>
+          <li><b>Di server:</b> buka Pengaturan, masuk ke bagian akun Google, lalu ketuk “Hapus catatan di server”. Semua catatan di server terhapus dan semua HP keluar dari akun.</li>
+          <li><b>Di HP:</b> buka Pengaturan, lalu ketuk “Hapus semua catatan”. Untuk menghapus pengaturan juga, hapus data situs Saku di browser.</li>
+          <li><b>Sambungan dengan Google:</b> buka <a href="https://myaccount.google.com/connections">daftar sambungan akun Google</a>, pilih Saku, lalu hapus.</li>
+        </ul>
+        <p>HP hilang? Masuk dengan akun yang sama di HP lain, lalu hapus dari sana. Kalau ingin menyimpan salinannya dulu, pakai menu Cadangan.</p>
+      </section>
+
+      <section>
+        <h2>Perubahan dan pertanyaan</h2>
+        <p>Kalau kebijakan ini berubah, halaman ini dan tanggal berlakunya ikut diperbarui.</p>
+        <p>Saku dikelola oleh adittanu. Kirim pertanyaan lewat <a href="https://github.com/adittanu/saku/issues">halaman pertanyaan Saku di GitHub</a>. Halaman itu terbuka untuk umum, jadi jangan menulis data pribadi di sana.</p>
+      </section>
+    </main>
+  </body>
+</html>
